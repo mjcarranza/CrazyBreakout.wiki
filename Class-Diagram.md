@@ -1,1 +1,1 @@
-Load class diagram image
+`<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://lucid.app/documents/embeddedchart/89b84222-5a37-40d9-992b-a980350a5a0d" id="hy8bbvTEShh_"></iframe></div>`
