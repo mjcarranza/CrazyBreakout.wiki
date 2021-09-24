@@ -8,4 +8,4 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 * [Class Diagram](https://github.com/mjcarranza/CrazyBreakout/wiki/Class-Diagram)
 * [Developed Data Structures Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Data-Structures-Description)
 * [Developed Algoritms Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Developed-Algorithms-Description)
-* [Issues Found as Bugs]()
+* [Issues Found as Bugs](https://github.com/mjcarranza/CrazyBreakout/wiki/Issues-Found-as-Bugs)
