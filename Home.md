@@ -4,7 +4,7 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 
 ### Secciones de la documentación
 * [Descripción del problema]()
-* [Administración del proyecto]()
+* [Administración del proyecto](https://github.com/mjcarranza/CrazyBreakout/wiki/Proyect-Management)
 * [Diagrama de Clases]()
 * [Descripción de las Estructuras de Datos]()
 * [Descripción de los Algoritmos Desarrollados]()
