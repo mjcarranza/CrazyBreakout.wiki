@@ -7,5 +7,5 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 * [Proyect Management](https://github.com/mjcarranza/CrazyBreakout/wiki/Proyect-Management)
 * [Class Diagram](https://github.com/mjcarranza/CrazyBreakout/wiki/Class-Diagram)
 * [Developed Data Structures Description]()
-* [Developed Algoritms Description]()
+* [Developed Algoritms Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Developed-Algorithms-Description)
 * [Issues Found as Bugs]()
