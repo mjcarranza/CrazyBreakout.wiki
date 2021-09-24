@@ -4,7 +4,6 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 
 ### Secciones de la documentación
 * [Problem Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Description-of-the-problem)
-* [Proyect Management](https://github.com/mjcarranza/CrazyBreakout/wiki/Proyect-Management)
 * [Class Diagram](https://github.com/mjcarranza/CrazyBreakout/wiki/Class-Diagram)
 * [Developed Data Structures Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Data-Structures-Description)
 * [Developed Algoritms Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Developed-Algorithms-Description)
