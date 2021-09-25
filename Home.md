@@ -10,4 +10,4 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 * [Issues Found as Bugs](https://github.com/mjcarranza/CrazyBreakout/wiki/Issues-Found-as-Bugs)
 
 ### Link to the proyect documentaation:
-[Link to the proyect documentation: ](file:///C:/Users/mario/Desktop/Doxygen%20Client%20documentation/Doxygen%20Documentation/html/index.html)
+[Documentation](file:///C:/Users/mario/Desktop/Doxygen%20Client%20documentation/Doxygen%20Documentation/html/index.html)
