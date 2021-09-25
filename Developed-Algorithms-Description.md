@@ -1,8 +1,48 @@
 ## For client:
-se realizo la implementacion de hilos para el manejo de las instruciones sin que el juego se quede estacado stucked, y se realiz[o un pequenio algoritmo de manera que se logre conectar al servidor mediante sockets.
+We used threads for the connection between client and server, this way the server can listen diferent clients apart. We also used threads in the client for the game not to be stucked at run time. For the connection with the server we implemented an algorithm which allows being in a constant communication. This is shown with the next code fragment:
+```cpp
+void Game::connecting(){
 
-para la conexion con el servidor se implemento un algoritmo que permie estar en constante comunicacion, y en caso de que se elimine el cliente o el servidor, el juego no responde.
+    // Connecting to the server.
+    client = new Client();
+    pthread_t hiloClient;
+    pthread_create(&hiloClient,0,clientRun,nullptr);
+    pthread_detach(hiloClient);
 
-se implemento un algoritrmo que permite visualizar cada uno de los componentes del juego en unainterfaz grafica y si es el caso, permite eliminarlos de la misma de ser necesario.
+    while (true){
+        string json;
+        //cin>>json;
+        if (json == "close"){
+            break;
+        }
+        client->setMessage(json.c_str());
+        break;
+    }
+    delete client;
+}
+```
 
-para cada uno de los componentes, se realizaron sus respectivas clases de forma que cuando sea necesario se cree un nuevo objeto sin verse afectado por los objetos creados con anterioridad.
+
+We implemented an algorithm for visualizing each component of the game in a user interface and it allows to remove components whenever a ball hits a block.
+```cpp
+scene = new QGraphicsScene(0,0,795,600);
+.
+.
+setScene(scene);
+.
+.
+.
+// create a ball
+Ball* ball = new Ball();
+ball->setPos(200,500);
+scene->addItem(ball);
+// create a paddle 
+Paddle* paddle = new Paddle();
+paddle->setPos(150,575);
+scene->addItem(paddle);
+paddle->grabMouse();
+
+```
+
+For each component we created their respective class, this whenever it is necessary the method creates a new object without compromising the ones created before.
+
