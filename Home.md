@@ -9,5 +9,5 @@ En esta página se encuentran las diferentes secciones que corresponden a la doc
 * [Developed Algoritms Description](https://github.com/mjcarranza/CrazyBreakout/wiki/Developed-Algorithms-Description)
 * [Issues Found as Bugs](https://github.com/mjcarranza/CrazyBreakout/wiki/Issues-Found-as-Bugs)
 
-### Link to the proyect documentaation:
-[Documentation](file:///C:/Users/mario/Desktop/Doxygen%20Client%20documentation/Doxygen%20Documentation/html/index.html)
+### Link to the proyect documentation:
+[Documentation](https://github.com/mjcarranza/CrazyBreakout/tree/main/Documentation%20Doxygen/html)
